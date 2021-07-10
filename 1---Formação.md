@@ -5,6 +5,7 @@
 [Maratona RD Station](https://www.youtube.com/watch?v=FIAOwTijHOM&list=PLZDplmteJJmCqMDwk5BEYr1Kq4vAwA2Bs) <br>
 [RDStation: DO ZERO AO AVANÇADO](https://www.youtube.com/watch?v=wBTY2mcL3Hw) <br>
 [GRATUITO - RD STATION Marketing (2020)](https://www.youtube.com/watch?v=ryXZyqsqn60) <br>
+[CURSO PREMIUM / GRATUITO - RD STATION Marketing (2020)](https://www.youtube.com/watch?v=ryXZyqsqn60&t=62s) <br>
 
 **Outros**
 
