@@ -19,10 +19,12 @@
 
 **Loja Virtual**
 
-01 - [5 REQUISITOS QUE VOCÊ PRECISA SABER ANTES DE MONTAR UMA LOJA VIRTUAL!](https://www.youtube.com/watch?v=7N55sCOoWhs) <br> 
-02 - [5 NICHOS QUE FAZEM SUCESSO EM LOJAS VIRTUAIS O ANO TODO!](https://www.youtube.com/watch?v=qgGD8CW_zJs) <br>
+01 - [COMO CRIAR UMA LOJA VIRTUAL - DO ZERO! CRIE SUA LOJA HOJE](https://www.youtube.com/watch?v=tAbdXGUhyFI) <br>
+02 - [5 REQUISITOS QUE VOCÊ PRECISA SABER ANTES DE MONTAR UMA LOJA VIRTUAL!](https://www.youtube.com/watch?v=7N55sCOoWhs) <br> 
+03 - [5 NICHOS QUE FAZEM SUCESSO EM LOJAS VIRTUAIS O ANO TODO!](https://www.youtube.com/watch?v=qgGD8CW_zJs) <br>
 
 **Outros**
 
+[...] <br>
 
 
