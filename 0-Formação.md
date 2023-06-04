@@ -17,6 +17,11 @@
 04 - [Criando um PLR do ZERO na Kwify e vendendo em 24 horas com TRÁFEGO PAGO](https://www.youtube.com/watch?v=DW6se4Xgbyw) <br>
 05 - [Criando um PLR com o CHAT GPT e vendendo ele na KIWIF](https://www.youtube.com/watch?v=p3ByFcXK9-g) <br>
 
+**Loja Virtual**
+
+01 - [5 REQUISITOS QUE VOCÊ PRECISA SABER ANTES DE MONTAR UMA LOJA VIRTUAL!](https://www.youtube.com/watch?v=7N55sCOoWhs) <br> 
+02 - [5 NICHOS QUE FAZEM SUCESSO EM LOJAS VIRTUAIS O ANO TODO!](https://www.youtube.com/watch?v=qgGD8CW_zJs) <br>
+
 **Outros**
 
 
