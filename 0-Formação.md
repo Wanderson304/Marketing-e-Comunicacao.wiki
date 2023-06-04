@@ -6,6 +6,7 @@
 02 - [[Curso Gratuito Kaisser] Marketing & Vendas](https://www.youtube.com/watch?v=lQV5myhSqCs&list=PLUkv8hZ8kunVjEKfgPdLQlD_Nk1vdILgq) <br>
 03 - [Aprenda os 3 passos para Criar um Negócio Digital do zero e as 4 Estratégias mais lucrativas para viver de internet!](https://joba.net.br/gratis#section-18709865) <br>
 04 - [Vendendo na prática](https://www.youtube.com/playlist?list=PLdstcQYwxgfhpK2zQZHBtw7ycLFiMFbp3) <br>
+05 - [Dominando o Marketing Digital - Curso Do Zero ao Avançado](https://hotmart.com/pt-br/marketplace/produtos/mktdigital/S50468184S) <br>
 
 **Intermediaries**
 
