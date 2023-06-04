@@ -13,6 +13,7 @@
 02 - [Vendendo na prática PLR em vídeo](https://www.youtube.com/playlist?list=PLdstcQYwxgfgNC2v1B5nVMchfgLdh_VdT) <br>
 03 - [O QUE EU FARIA SE COMEÇASSE HOJE NO MERCADO DE PLR (Começando Do Zero)](https://www.youtube.com/watch?v=0qfD18qnFM8) <br>
 04 - [Criando um PLR do ZERO na Kwify e vendendo em 24 horas com TRÁFEGO PAGO](https://www.youtube.com/watch?v=DW6se4Xgbyw) <br>
+05 - [Criando um PLR com o CHAT GPT e vendendo ele na KIWIF](https://www.youtube.com/watch?v=p3ByFcXK9-g) <br>
 
 **Outros**
 
