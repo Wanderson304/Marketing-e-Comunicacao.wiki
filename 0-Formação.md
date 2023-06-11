@@ -8,6 +8,7 @@
 04 - [Vendendo na prática](https://www.youtube.com/playlist?list=PLdstcQYwxgfhpK2zQZHBtw7ycLFiMFbp3) <br>
 05 - [Dominando o Marketing Digital - Curso Do Zero ao Avançado](https://hotmart.com/pt-br/marketplace/produtos/mktdigital/S50468184S) <br>
 06 - [Curso de Marketing Digital Gratuito](https://rduniversity.com.br/course/curso-de-marketing-digital-gratuito?utm_source=search&utm_medium=cpc&utm_campaign=BR-INB-RDU-SEARCH-NOVOS_LEADS-CURSOS_GRATUITOS_DSA&utm_content=curso-de-marketing-digital-gratuito&utm_term=-&gclid=Cj0KCQjw7PCjBhDwARIsANo7Cgnh0tynght7Gc5G7P5HUbEluKYDAU61qwJyc0VTxi7D9arkN2A2g8kaArlIEALw_wcB) <br>
+07 - [formulanegocioonline](https://formulanegocioonline.digital/?ref=X3305205T&hsrc=eW91dHViZTIwMTk%3D) <br>
 
 **Intermediaries**
 
