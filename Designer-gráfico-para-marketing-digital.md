@@ -4,3 +4,7 @@
 [AULÃO DE FIGMA - Criando uma Landing Page do zero!](https://www.youtube.com/watch?v=CLfBN8zLXw4) <br>
 [Como fazer Design para lançamento](https://www.youtube.com/watch?v=M9IAO1IDFzw) <br>
 [Como animar tela de Onboarding no figma | Smart Animate](https://www.youtube.com/watch?v=jXwlvdHWXi8) <br>
+
+**Outros**
+
+[Arte Gráficas prontas](https://thesecretpack.com.br/?fbclid=IwAR000uM-iEX3qKtn7DL4aVsHPNGNwV6Gxx9xHae-26LQpdbxS9ErjgQFkFs) <br>
