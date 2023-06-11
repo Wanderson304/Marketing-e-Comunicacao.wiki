@@ -1,5 +1,6 @@
 **Hotmart**
 
+[Hotmart curso básico](https://www.youtube.com/watch?v=wcEq4IB2_04&list=PLYbVFVkJjihKA_vvEve4GR-ycHhbKLmkG) <br>
 [Como começar do zero na Hotmart SEM comprar curso ](https://www.youtube.com/watch?v=UErreLKl_Dw) <br>
 [Como fazer lançamento de produtos digitais com Erico Rocha | Jornada Hotmart MASTERS](https://www.youtube.com/watch?v=Z_pXUsZVAt8) <br>
 [TUTORIAL: Como Cadastrar um Produto na Hotmart (Passo a Passo)](https://www.youtube.com/watch?v=mKgL6h81V5U) <br>
