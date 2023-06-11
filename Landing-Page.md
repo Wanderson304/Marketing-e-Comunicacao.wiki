@@ -7,13 +7,14 @@
 [CRIEI uma LANDING PAGE com AI](https://www.youtube.com/watch?v=SaTw7mrEwlo) <br>
 [Como criar uma Landing Page de sucesso) - @Curso em Vídeo como anunciar na Internet](https://www.youtube.com/watch?v=vRFkC0SANsQ) <br>
 
+[Como Fazer uma LANDING PAGE no WordPress e Elementor [Do Zero e Passo a passo]](https://www.youtube.com/watch?v=XM_xZhvEygg&list=PLa3bnULYnrpH6Ay_SUCiSib6vk96m98vz) <br>
 [Como fazer um fundo IMPACTANTE para LANDING PAGES! (Manipulação, e muito mais)](https://www.youtube.com/watch?v=gqQe2O-snuk) <br>
 [Como CRIAR uma LANDING PAGE para vender produtos Dropshipping](https://www.youtube.com/watch?v=ogwKxKYruHM) <br>
 [Criando uma página de vendas incrível com o Canva - Tutorial passo a passo](https://www.youtube.com/watch?v=LGTz_4X5CMQ) <br>
 [LANDING PAGE | 3 FORMAS de Como Criar Sua PAGINA DE VENDAS Para Trabalhar no MARKETING DIGITAL](https://www.youtube.com/watch?v=XOrvkrFAzPg) <br>
 [MARKETING DIGITAL: COMO FAZER UMA LANDING PAGE * Gratuito *](https://www.youtube.com/watch?v=up1rTmGGgcw) <br>
 [Como criar uma Landing Page para Gestores de Tráfego [Passo a Passo completo]](https://www.youtube.com/watch?v=NRDj9UUKbBE) <br>
-[ELEMENTOS NECESSÁRIOS PARA TER UMA PÁGINA DE ALTA CONVERSÃO](https://www.youtube.com/watch?v=XdouTIM7SGE) - **TOP** <br>
+[ELEMENTOS NECESSÁRIOS PARA TER UMA PÁGINA DE ALTA CONVERSÃO](https://www.youtube.com/watch?v=XdouTIM7SGE) - [[TOP]] <br>
 [Como criar uma Land Page de alta conversão 100% GRÁTIS para CORRETOR DE IMÓVEIS 2021](https://www.youtube.com/watch?v=xxIZ2s-4ET4) <br>
 
 [Associado a lançamento de produto]() <br>
