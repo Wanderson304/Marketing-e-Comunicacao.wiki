@@ -16,5 +16,6 @@
 [Como criar uma Landing Page para Gestores de Tráfego [Passo a Passo completo]](https://www.youtube.com/watch?v=NRDj9UUKbBE) <br>
 [ELEMENTOS NECESSÁRIOS PARA TER UMA PÁGINA DE ALTA CONVERSÃO](https://www.youtube.com/watch?v=XdouTIM7SGE) - [[TOP]] <br>
 [Como criar uma Land Page de alta conversão 100% GRÁTIS para CORRETOR DE IMÓVEIS 2021](https://www.youtube.com/watch?v=xxIZ2s-4ET4) <br>
+[Cursos e Super Pack de Páginas de Vendas LNAD PAGE](https://designerfree.online/mastersites/index.php/testeest/) <br>
 
 [Associado a lançamento de produto]() <br>
