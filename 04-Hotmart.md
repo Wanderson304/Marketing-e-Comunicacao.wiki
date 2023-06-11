@@ -6,3 +6,7 @@
 [TUTORIAL: Como Cadastrar um Produto na Hotmart (Passo a Passo)](https://www.youtube.com/watch?v=mKgL6h81V5U) <br>
 [Hotmart Passo a Passo p/ Iniciantes 2023, Atualizado (Afiliado do Zero, Venda Hoje, Completo)](https://www.youtube.com/watch?v=Tu57ck85mtg) <br>
 [COMO FAZER A PRIMEIRA VENDA NA HOTMART EM 15 MINUTOS!! (passo a passo)](https://www.youtube.com/watch?v=Q7khQ3iroFY) <br>
+
+**Outros**
+
+[Como Cadastrar Produto Na HOTMART Para Vender 🔥 Criar Produto Na Hotmart Em 2023](https://www.youtube.com/watch?v=sViwW9vOnBA) <br>
