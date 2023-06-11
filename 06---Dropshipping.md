@@ -4,6 +4,8 @@
 [Curso COMPLETO de Dropshipping para INICIANTES - Como Criar uma Loja Shopify do ZERO AULA #05](https://www.youtube.com/watch?v=VsLO0Uh_-rQ) <br>
 [TESTEI DROPSHIPPING POR 10 DIAS (2023)](https://www.youtube.com/watch?v=XsO9NGltb9w) <br>
 [Marketplace Sem Estoque Dropshipping Mercado Livre e Shopee](https://www.udemy.com/course/marketplace-sem-estoque-dropshipping-mercado-livre-e-shopee/) <br>
+[COMO GANHAR 500 REAIS POR DIA COM DROPSHIPPING COMEÇANDO DO ZERO](https://www.youtube.com/watch?v=OhRHy9f1ebs&list=PL-Wgmtd8hExadyQ-s0JIZF8Wbc4q-mnUF) <br>
+
 [LOJA DE DROPSHIPPING DO ZERO NA SHOPIFY [ATUALIZADO 2022]](https://www.youtube.com/watch?v=raP59mHYqKQ) <br>
 [Curso COMPLETO de Dropshipping para INICIANTES 2022 - Como Criar uma Loja Shopify do ZERO](https://www.youtube.com/watch?v=7cY4yP7kHyo) <br>
 
