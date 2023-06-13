@@ -18,4 +18,8 @@
 [Como criar uma Land Page de alta conversão 100% GRÁTIS para CORRETOR DE IMÓVEIS 2021](https://www.youtube.com/watch?v=xxIZ2s-4ET4) <br>
 [Cursos e Super Pack de Páginas de Vendas LNAD PAGE](https://designerfree.online/mastersites/index.php/testeest/) <br>
 
+**Outros**
+
+[Curso ninja Lane Pages](https://arthurbenatti.com.br/curso/?fbclid=PAAaY9PzeqSG9iGed_hfdaX7XXSVS7qsJ5AI83cP7912evPNR8O3Yov9Xxhg4_aem_th_AcfvQjtm5DvDstI2Ct4N3bTV7_gAJyqor0lWZlQGRrZWg6QLnjxqZkv6OIHO8gzcCj4I2jiOcHIvECptVOosBpUo) <br>
+
 [Associado a lançamento de produto]() <br>
