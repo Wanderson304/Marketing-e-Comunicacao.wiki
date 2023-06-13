@@ -20,6 +20,7 @@
 
 **Outros**
 
-[Curso ninja Lane Pages](https://arthurbenatti.com.br/curso/?fbclid=PAAaY9PzeqSG9iGed_hfdaX7XXSVS7qsJ5AI83cP7912evPNR8O3Yov9Xxhg4_aem_th_AcfvQjtm5DvDstI2Ct4N3bTV7_gAJyqor0lWZlQGRrZWg6QLnjxqZkv6OIHO8gzcCj4I2jiOcHIvECptVOosBpUo) <br>
+[Curso ninja Lage Pages](https://arthurbenatti.com.br/curso/?fbclid=PAAaY9PzeqSG9iGed_hfdaX7XXSVS7qsJ5AI83cP7912evPNR8O3Yov9Xxhg4_aem_th_AcfvQjtm5DvDstI2Ct4N3bTV7_gAJyqor0lWZlQGRrZWg6QLnjxqZkv6OIHO8gzcCj4I2jiOcHIvECptVOosBpUo) <br>
+[Curso ninja Lage Pages II]() <br>
 
-[Associado a lançamento de produto]() <br>
+[Associado a lançamento de produto](https://cursodomineocanva.com/?utm_source=DC%5BABO%5D%5BTESTE+DE+CRIATIVOS%5D%5BLAL_SEGUIDORES%5D&utm_medium=ADS_NOVO_13&utm_campaign=ADS_NOVO_13&utm_content=Facebook_Mobile_Feed&fbclid=IwAR20IDcTBhPaTdMt7t9SOAyqoAGWcShrFCSw5-82yoEBp1NrCDyY9g0Eslg_aem_th_AW42pFP-ATV_ql3Tpi6hgpFpzp1wCF8hQnzv9Bk4epo0bzqJQGfbQjO5FULAhRG9tfr6b4-zi8_NCe883alsErcI) <br>
