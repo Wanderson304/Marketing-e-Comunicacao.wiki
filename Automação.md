@@ -5,6 +5,7 @@
 [E-mail Marketing: Criando uma automação de aniversário no RD Station](https://www.youtube.com/watch?v=cXiiZFkCrDQ) <br>
 [Automação de Marketing ganhe tempo, aumente suas vendas e esquente seus Leads](https://www.youtube.com/watch?v=tbQ0Fzb2GGk) <br>
 [AULA PREMIUM - AUTOMAÇÃO DE E-MAIL MARKETING RD STATION (2020)](https://www.youtube.com/watch?v=PQs_tzatsaI) <br>
+[Formação de automação para Marketing Digital](https://automatiklabs.com.br/a-pro/) <br>
 
 **Outros**
 
