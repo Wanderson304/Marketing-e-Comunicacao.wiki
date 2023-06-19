@@ -1,2 +1,11 @@
 **Ecommerce - Loja Mercado Shops**
 
+[Como montar uma loja completa no Mercado Shops em 1 hora](https://www.youtube.com/watch?v=XxuwubWnsaw) <br>
+[Curso Completo de Mercado Shops: Modulo 1 de 4](https://www.youtube.com/watch?v=SZ5ssa6g9rI) <br>
+[Curso Completo de Mercado Shops: Modulo 2 de 4](https://www.youtube.com/watch?v=NmtVMHY0pGY) <br>
+[Curso Completo de Mercado Shops: Modulo 3 de 4](https://www.youtube.com/watch?v=WJ9UVNTUcpg) <br>
+[Curso Completo de Mercado Shops: Modulo 4 de 4 ](https://www.youtube.com/watch?v=O0zraOrrDhQ) <br>
+[Crie sua loja online e comece a vender!](https://www.youtube.com/watch?v=3y5fbVGwoLQ) <br>
+
+
+
