@@ -32,6 +32,7 @@
 [Como fazer ANÚNCIOS DO ZERO no FACEBOOK ADS em 2023 (Tutorial na tela) | Live](https://www.youtube.com/watch?v=zl2gPLqSs1o) <br>
 [COMO ANUNCIAR NO FACEBOOK E INSTAGRAM PARA INICIANTES EM 2023 - 100% ATUALIZADO ](https://www.youtube.com/watch?v=9GMepBcPAzY) <br>
 [ATENÇÃO AFILIADO INICIANTE: NÃO FAÇA ANÚNCIOS USANDO LINK DE AFILIADO!](https://www.youtube.com/watch?v=sHWvU3Cqg64&list=PLDgZ2g0DPxlxLr5W2LLnQ1jxNN1U4Ivm2) <br>
+[Facebook Ads: DO ZERO à sua primeira campanha no ar em 15 MINUTOS (Aula para iniciantes) ](https://www.youtube.com/watch?v=DRv7Ffpw6eU) <br>
 
 **Google Ads Manager**
 
