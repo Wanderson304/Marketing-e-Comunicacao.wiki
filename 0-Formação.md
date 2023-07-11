@@ -8,10 +8,10 @@
 04 - [Vendendo na prática](https://www.youtube.com/playlist?list=PLdstcQYwxgfhpK2zQZHBtw7ycLFiMFbp3) <br>
 05 - [Dominando o Marketing Digital - Curso Do Zero ao Avançado](https://hotmart.com/pt-br/marketplace/produtos/mktdigital/S50468184S) <br>
 06 - [Curso de Marketing Digital Gratuito](https://rduniversity.com.br/course/curso-de-marketing-digital-gratuito?utm_source=search&utm_medium=cpc&utm_campaign=BR-INB-RDU-SEARCH-NOVOS_LEADS-CURSOS_GRATUITOS_DSA&utm_content=curso-de-marketing-digital-gratuito&utm_term=-&gclid=Cj0KCQjw7PCjBhDwARIsANo7Cgnh0tynght7Gc5G7P5HUbEluKYDAU61qwJyc0VTxi7D9arkN2A2g8kaArlIEALw_wcB) <br>
-07 - [formulanegocioonline](https://formulanegocioonline.digital/?ref=X3305205T&hsrc=eW91dHViZTIwMTk%3D) <br>
 
 **Intermediaries**
 
+00 - [formulanegocioonline](https://formulanegocioonline.digital/?ref=X3305205T&hsrc=eW91dHViZTIwMTk%3D) <br>
 01 - [PLR do ZERO Passo a Passo, como iniciar um projeto PLR do zero e ter muito resultado](https://www.youtube.com/watch?v=R6osoPtYurc) <br>
 02 - [Vendendo na prática PLR em vídeo](https://www.youtube.com/playlist?list=PLdstcQYwxgfgNC2v1B5nVMchfgLdh_VdT) <br>
 03 - [O QUE EU FARIA SE COMEÇASSE HOJE NO MERCADO DE PLR (Começando Do Zero)](https://www.youtube.com/watch?v=0qfD18qnFM8) <br>
