@@ -6,6 +6,7 @@
 [Marketplace Sem Estoque Dropshipping Mercado Livre e Shopee](https://www.udemy.com/course/marketplace-sem-estoque-dropshipping-mercado-livre-e-shopee/) <br>
 [Aprenda tudo em como vender no Mercado Livre](https://www.udemy.com/course/profissao-mercado-lider/) <br>
 [Gerente de E-commerce, Planejamento e Montagem Passo a Passo](https://www.udemy.com/course/e-commerce-planejamento-e-montagem-passo-a-passo/) <br>
+
 [Facebook Marketplace Completo do Zero ao Avançado](https://www.udemy.com/course/facebook-marketplace-venda-produtos-pela-internet-sem-site/) <br>
 [Curso de Gestão de Marketplaces](https://www.comschool.com.br/produto/curso-de-gestao-de-marketplaces/) - [[Em Observação]] <br>
 
