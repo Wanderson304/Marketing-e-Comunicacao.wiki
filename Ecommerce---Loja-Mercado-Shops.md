@@ -7,5 +7,7 @@
 [Curso Completo de Mercado Shops: Modulo 4 de 4 ](https://www.youtube.com/watch?v=O0zraOrrDhQ) <br>
 [Crie sua loja online e comece a vender!](https://www.youtube.com/watch?v=3y5fbVGwoLQ) <br>
 
+Associado a [Marketplace](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Marketplace) <br>
+
 
 
