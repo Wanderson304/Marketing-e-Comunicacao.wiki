@@ -1,5 +1,7 @@
 **Ecommerce - Loja Mercado Shops**
 
+[[Obs:]] após os cursos abaixo entre para o mercado e foque em produtos de informática <br>
+
 [Como montar uma loja completa no Mercado Shops em 1 hora](https://www.youtube.com/watch?v=XxuwubWnsaw) <br>
 [Curso Completo de Mercado Shops: Modulo 1 de 4](https://www.youtube.com/watch?v=SZ5ssa6g9rI) <br>
 [Curso Completo de Mercado Shops: Modulo 2 de 4](https://www.youtube.com/watch?v=NmtVMHY0pGY) <br>
