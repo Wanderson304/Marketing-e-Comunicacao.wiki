@@ -13,5 +13,11 @@
 
 Associado a [Marketplace](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Marketplace) <br>
 
+**Outros**
+
+[VENDI NO MERCADO LIVRE E NÃO SEI O QUE FAZER. Saiba o passo a passo para fazer o seu primeiro envio!](https://www.youtube.com/watch?v=B89sP7HyfrQ) <br>
+[Fiz minha 1ªVENDA, e agora? | Passo a passo após a 1ª venda no Mercado Livre | Guia definitivo](https://www.youtube.com/watch?v=GaNGURG65-0) <br>
+[Vendi no Mercado Livre, e agora? Embalagem, etiqueta, peso, frete. Como proceder?](https://www.youtube.com/watch?v=ZQ66_Dkq9tk) <br>
+
 
 
