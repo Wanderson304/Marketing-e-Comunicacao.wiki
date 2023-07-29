@@ -12,6 +12,8 @@
 [Crie sua loja online e comece a vender!](https://www.youtube.com/watch?v=3y5fbVGwoLQ) <br>
 
 Associado a [Marketplace](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Marketplace) <br>
+Associado a [Formação](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/0-Forma%C3%A7%C3%A3o) <br>
+Associado a [Marketplace](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Marketplace) <br>
 
 **Outros**
 
