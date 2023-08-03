@@ -25,6 +25,8 @@
 [DIY Montando um Totem de balcão com Box Android e um monitor de PC usado por R$280 reais](https://www.youtube.com/watch?v=iJOYKlFbulc) <br>
 
 [Curso Especialista Mídia Indoor](https://www.eccostv.com.br/vendas-2/) <br>
+[TREINAMENTO ESPECIALISTA EM ARTE PARA MÍDIA INDOOR](https://hotmart.com/pt-br/marketplace/produtos/treinamento-especialista-em-arte-para-midia-indoor/L76704938G) <br>
+[E-Book RSS Training Criando Sistema de RSS para Mídia Indoor no Google Apresentação](https://menu-food.lojaintegrada.com.br/e-book-rss-training-criando-sistema-de-rss-para-midia-indoor-no-google-apresentacao) <br>
 [Curso Treinamento Especialista em TV Corporativa](https://p.eduzz.com/1444678) <br>
 
 **Menus**
@@ -44,8 +46,6 @@
 [QUANTO COBRAR EM MEU PROJETO DE MÍDIA INDOOR CORPORATIVO.](https://www.youtube.com/watch?v=68Lh2Xv8Klk) <br>
 [Quanto cobro em meu projeto de mídia indoor comercial?](https://www.youtube.com/watch?v=XJOdHBpaxKk) <br>
 [DICAS DE OURO 1 : OFERECENDO A MÍDIA INDOOR A SEU CLIENTE COMERCIAL](https://www.youtube.com/watch?v=-moX0BkymAc) <br>
-[]() <br>
-[]() <br>
 
 **Outros**
 
