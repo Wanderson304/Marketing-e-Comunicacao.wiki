@@ -28,6 +28,7 @@
 [TREINAMENTO ESPECIALISTA EM ARTE PARA MÍDIA INDOOR](https://hotmart.com/pt-br/marketplace/produtos/treinamento-especialista-em-arte-para-midia-indoor/L76704938G) <br>
 [E-Book RSS Training Criando Sistema de RSS para Mídia Indoor no Google Apresentação](https://menu-food.lojaintegrada.com.br/e-book-rss-training-criando-sistema-de-rss-para-midia-indoor-no-google-apresentacao) <br>
 [Curso Treinamento Especialista em TV Corporativa](https://p.eduzz.com/1444678) <br>
+[CURSO DE COMO CRIAR UMA EMPRESA DE MÍDIA INDOOR DO ZERO](https://panorami.com.br/produto/programa-de-membros/) <br>
 
 **Menus**
 
