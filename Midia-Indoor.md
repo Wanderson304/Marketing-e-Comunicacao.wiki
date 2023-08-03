@@ -21,6 +21,11 @@
 [Quanto eu devo cobrar pelo meu trabalho de Mídia Indoor? - Como ter mais clientes na plataforma.](https://www.youtube.com/watch?v=jY3BqZNOI1I) <br>
 [Sistema de RSS para de Mídia Indoor com o Google Planilha - Totalmente grátis](https://www.youtube.com/watch?v=rokQM0oFs5U) <br>
 [Instalando Sistema de Mídia Indoor em qualquer Box Android](https://www.youtube.com/watch?v=LJ2RDLtyz-Q) <br>
+[Mídia Indoor no Pendrive Contínuo na Tv!](https://www.youtube.com/watch?v=jnU_rtp0sRw) <br>
+[DIY Montando um Totem de balcão com Box Android e um monitor de PC usado por R$280 reais](https://www.youtube.com/watch?v=iJOYKlFbulc) <br>
+
+[Curso Especialista Mídia Indoor](https://www.eccostv.com.br/vendas-2/) <br>
+[Curso Treinamento Especialista em TV Corporativa](https://p.eduzz.com/1444678) <br>
 
 **Menus**
 
@@ -29,8 +34,22 @@
 **sites e Blogs**
 
 [Menu food](https://menu-food.lojaintegrada.com.br/) - sites de compra de arte <br>
-
-**Outros**
+[Eccos TV](www.eccostv.com.br) - sites de compra de arte<br>
 
 [Food-Menu menu Digital](https://www.youtube.com/@FoodMenuMenuDigital) - Canal do youtube <br>
 [Eccos TV mídia indoor](https://www.youtube.com/@EccosTVmidiaindoor) - Canal do youtube <br>
+
+**Cobrança de midia**
+
+[QUANTO COBRAR EM MEU PROJETO DE MÍDIA INDOOR CORPORATIVO.](https://www.youtube.com/watch?v=68Lh2Xv8Klk) <br>
+[Quanto cobro em meu projeto de mídia indoor comercial?](https://www.youtube.com/watch?v=XJOdHBpaxKk) <br>
+[DICAS DE OURO 1 : OFERECENDO A MÍDIA INDOOR A SEU CLIENTE COMERCIAL](https://www.youtube.com/watch?v=-moX0BkymAc) <br>
+[]() <br>
+[]() <br>
+
+**Outros**
+
+[???]() <br>
+
+
+
