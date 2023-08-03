@@ -18,12 +18,9 @@
 [5- ITENS ESSENCIAIS PARA INICIAR SEU PROJETO DE TV INDOOR- COMERCIAL/PUBLICÍTARIA](https://www.youtube.com/watch?v=lWQLRa3kmkU) <br>
 [Sistema para Totem Digital com o Fire Tv Stick da Amazon](https://www.youtube.com/watch?v=D0PjKQSE4HQ) <br>
 [Mídia box, que usamos em nossa rede de mídia indoor](https://www.youtube.com/watch?v=r7AxpontHD4) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Quanto eu devo cobrar pelo meu trabalho de Mídia Indoor? - Como ter mais clientes na plataforma.](https://www.youtube.com/watch?v=jY3BqZNOI1I) <br>
+[Sistema de RSS para de Mídia Indoor com o Google Planilha - Totalmente grátis](https://www.youtube.com/watch?v=rokQM0oFs5U) <br>
+[Instalando Sistema de Mídia Indoor em qualquer Box Android](https://www.youtube.com/watch?v=LJ2RDLtyz-Q) <br>
 
 **Menus**
 
@@ -31,9 +28,7 @@
 
 **sites e Blogs**
 
-[]() <br>
-[]() <br>
-[]() <br>
+[Menu food](https://menu-food.lojaintegrada.com.br/) - sites de compra de arte <br>
 
 **Outros**
 
