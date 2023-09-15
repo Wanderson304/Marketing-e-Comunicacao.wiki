@@ -11,3 +11,11 @@
 [Como Criar e Personalizar Ícones do Stories do Instagram?](https://www.youtube.com/watch?v=1LBz7R-bEdE) <br>
 [Como Fazer Capa para Destaque do Instagram? | Personalizada e Profissional](https://www.youtube.com/watch?v=xqorBhcA0_U) <br>
 [Artes prontas free](https://br.freepik.com/fotos-vetores-gratis/logo-comida) <br> 
+
+**Paleta de cores**
+
+[Color Adobe](https://color.adobe.com/pt/create/color-wheel) <br>
+[Ency color pedia](https://encycolorpedia.pt/ff0000) <br>
+[Celke](https://celke.com.br/artigo/tabela-de-cores-html-nome-hexadecimal-rgb) <br>
+
+
