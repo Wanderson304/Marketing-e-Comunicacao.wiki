@@ -57,4 +57,11 @@
 [Ludsce](https://www.youtube.com/watch?v=oBUpUJIGdcw) - [Siba mais aqui](https://github.com/bjverde/ludsce) - [[Gratuito]] <br>
 [Xibo CMS](https://www.youtube.com/watch?v=xHqyjX2E9zE) <br>
 
+[Instalação Xibo CMS e Client PARTE 1](https://www.youtube.com/watch?v=xHqyjX2E9zE) <br>
+[Instalação Xibo CMS e Client PARTE 2](https://www.youtube.com/watch?v=kddRpNKXcLM) <br>
+[]() <br>
+[Install Xibo no Docker](https://www.youtube.com/watch?v=kGQmP5V6fgk&list=PL-056vrOo5UDw-yEYkuScPGM7PCS4YsY-&index=1) <br>
+
+
+
 
