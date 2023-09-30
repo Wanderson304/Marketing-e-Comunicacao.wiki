@@ -6,4 +6,4 @@
 [Afiliado Hotmart: 5 Passos Para 1ª Venda Com MiniSites de Afiliado - Aulão Completo!](https://www.youtube.com/watch?v=8r9zEWyXFbc) <br>
 [COMO CRIAR UMA PÁGINA DE VENDAS DE GRAÇA PARA SEU PLR *profissional*](https://www.youtube.com/watch?v=B5kw-f04mXM) <br>
 
-[Associado a Landing Page]() <br>
+[Associado a Landing Page](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Landing-Page) <br>
