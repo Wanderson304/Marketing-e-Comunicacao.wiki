@@ -53,6 +53,6 @@
 
 [RSS Script](https://onplayer.app.br/courses/rss-script/) <br>
 [OnPlayer: Inscreva-Se Para Baixar](https://onplayer.app.br/courses/onplayer-aplicativo-android-para-midia-indoor/) <br>
-
+[DS facil](https://dsfacil.com/) - [[ Sistema de midia]]<br>
 
 
