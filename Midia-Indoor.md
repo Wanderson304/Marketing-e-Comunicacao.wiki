@@ -55,5 +55,6 @@
 [OnPlayer: Inscreva-Se Para Baixar](https://onplayer.app.br/courses/onplayer-aplicativo-android-para-midia-indoor/) <br>
 [DS facil](https://dsfacil.com/) - [[ Sistema de midia]] - [Siba mais aqui](https://www.youtube.com/watch?v=qJFFkzrwvO8) <br>
 [Ludsce](https://www.youtube.com/watch?v=oBUpUJIGdcw) - [Siba mais aqui](https://github.com/bjverde/ludsce) - [[Gratuito]] <br>
+[Xibo CMS](https://www.youtube.com/watch?v=xHqyjX2E9zE) <br>
 
 
