@@ -60,7 +60,7 @@
 
 [Instalação Xibo CMS e Client PARTE 1](https://www.youtube.com/watch?v=xHqyjX2E9zE) <br>
 [Instalação Xibo CMS e Client PARTE 2](https://www.youtube.com/watch?v=kddRpNKXcLM) <br>
-[INSTALL XIBO-DOCKER CLOUD + SSL | UBUNTU 18.04 LTS | XIBO 3.2](https://www.youtube.com/watch?v=esg5TnaQOTQ&list=PLYfNdfBcholiZfQqShdMYhmRJA5uzgTeS&index=11) <br>
+[Xibo CMS with Docker on Ubuntu 22.04](https://community.xibo.org.uk/t/xibo-cms-with-docker-on-ubuntu-22-04/9392) <br>
 [Install Xibo no Docker](https://www.youtube.com/watch?v=kGQmP5V6fgk&list=PL-056vrOo5UDw-yEYkuScPGM7PCS4YsY-&index=1) <br>
 
 
