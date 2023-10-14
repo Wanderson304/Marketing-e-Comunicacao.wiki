@@ -63,6 +63,11 @@
 [Xibo CMS with Docker on Ubuntu 22.04](https://community.xibo.org.uk/t/xibo-cms-with-docker-on-ubuntu-22-04/9392) <br>
 [Install Xibo no Docker](https://www.youtube.com/watch?v=kGQmP5V6fgk&list=PL-056vrOo5UDw-yEYkuScPGM7PCS4YsY-&index=1) <br>
 
+**Luds**
+
+[LUDS, Software Livre PHP, Digital Signage ou mídia indoor ou mídia tv.](https://www.youtube.com/watch?v=uJiLYIV-EUw&t=0s) <br>
+[Instalação Luds](https://github.com/bjverde/ludsce) <br>
+[Adianti Studio, script instalação Linux](https://www.youtube.com/watch?v=XxsUtIALMdk&t=214s) <br>
 
 
 
