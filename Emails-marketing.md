@@ -20,6 +20,8 @@ Associado a [n8n](https://github.com/Wanderson304/RPA-Robotic-Process-Automation
 
 [Doc Geral](https://docs.mautic.org/en/5.2/) <br>
 
+Associado a [n8n](https://github.com/Wanderson304/RPA-Robotic-Process-Automation/wiki/n8n) <br>
+
 [[Guia Prático] Como usar o Mautic](https://www.youtube.com/watch?v=M1b49eLNJx0) <br>
 [[Guia Prático 2] Como usar o Mautic](https://www.youtube.com/watch?v=Y2MLWaLN8WI) <br>
 [[Guia Prático 3] Como usar o Mautic](https://www.youtube.com/watch?v=_ignAzPVtsk&list=PL6WacTcxV8LNhMe4kKQplv5zSzgy_JcQw) <br>
