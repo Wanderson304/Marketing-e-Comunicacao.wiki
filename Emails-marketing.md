@@ -1,5 +1,7 @@
 **E-mails**
 
+Associado a [n8n](https://github.com/Wanderson304/RPA-Robotic-Process-Automation/wiki/n8n) <br>
+
 [Como Criar e Enviar E-mails com o RD STATION Marketing | Tutorial RD Station](https://www.youtube.com/watch?v=RZkLUXfBafU) <br>
 [COMO CRIAR EMAIL MARKETING no RD? Aprenda o passo a passo!](https://www.youtube.com/watch?v=mNvzL1ihCXI) <br>
 [Introdução ao E mail Marketing (2023) - Curso Completo Grátis](https://www.youtube.com/watch?v=-cbI4PhIcQU) <br>
