@@ -13,4 +13,13 @@
 [Automação de Marketing é Muito Mais Que E-Mail Marketing!](https://www.youtube.com/watch?v=n68JfC2EKPk) <br>
 [Email Marketing Gratuito Ilimitado - Aprenda a usar a ferramenta NITRONEWS!](https://www.youtube.com/watch?v=n68JfC2EKPk) <br>
 [O Melhor Email Marketing Gratuito e ILIMITADO](https://www.youtube.com/watch?v=jc0Rasr_6s0) <br>
-[]() <br>
+
+**Mautic**
+
+[Doc Geral](https://docs.mautic.org/en/5.2/) <br>
+
+[[Guia Prático] Como usar o Mautic](https://www.youtube.com/watch?v=M1b49eLNJx0) <br>
+[[Guia Prático 2] Como usar o Mautic](https://www.youtube.com/watch?v=Y2MLWaLN8WI) <br>
+[[Guia Prático 3] Como usar o Mautic](https://www.youtube.com/watch?v=_ignAzPVtsk&list=PL6WacTcxV8LNhMe4kKQplv5zSzgy_JcQw) <br>
+[Curso Iniciante](https://www.youtube.com/playlist?list=PL64ku5MR3gL6Oul8GCfbsieQ1jTgU-TXC) <br>
+
