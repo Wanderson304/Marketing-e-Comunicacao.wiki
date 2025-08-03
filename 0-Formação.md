@@ -1,5 +1,7 @@
 **Formação**
 
+Associado a [Gestao de Vendas](https://github.com/Wanderson304/Gestao-de-Vendas/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
 **Inicial**
 
 01 - [Marketing Digital: Guia COMPLETO para Começar do Zero](https://www.youtube.com/watch?v=MQDUUodMfCQ&list=PLDolWZnVdBr1gR-ZLKFenvOzb9LGmpaA6) - Aula 08 - ... <br>
