@@ -9,7 +9,7 @@ Associado a [Gestao de Vendas](https://github.com/Wanderson304/Gestao-de-Vendas/
 03 - [Aprenda os 3 passos para Criar um Negócio Digital do zero e as 4 Estratégias mais lucrativas para viver de internet!](https://joba.net.br/gratis#section-18709865) <br>
 04 - [Vendendo na prática](https://www.youtube.com/playlist?list=PLdstcQYwxgfhpK2zQZHBtw7ycLFiMFbp3) <br>
 05 - [Dominando o Marketing Digital - Curso Do Zero ao Avançado](https://hotmart.com/pt-br/marketplace/produtos/mktdigital/S50468184S) <br>
-06 - [Curso de Marketing Digital Gratuito](https://rduniversity.com.br/course/curso-de-marketing-digital-gratuito?utm_source=search&utm_medium=cpc&utm_campaign=BR-INB-RDU-SEARCH-NOVOS_LEADS-CURSOS_GRATUITOS_DSA&utm_content=curso-de-marketing-digital-gratuito&utm_term=-&gclid=Cj0KCQjw7PCjBhDwARIsANo7Cgnh0tynght7Gc5G7P5HUbEluKYDAU61qwJyc0VTxi7D9arkN2A2g8kaArlIEALw_wcB) <br>
+06 - [Marketing - Venda todo dia](https://web.telegram.org/a/#6625066736) <br>
 
 Siga para [Marketplace](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Marketplace) <br>
 
