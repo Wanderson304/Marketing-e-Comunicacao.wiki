@@ -9,7 +9,8 @@ Associado a [designer Gráfico](https://github.com/Wanderson304/Marketing-e-Comu
 
 **Corel Draw**
 
-[]() <br>
+[Curso Grátis de Corel Draw Completo do zero ao avançado 2023](https://www.youtube.com/watch?v=8YI51oCgnA8&list=PLlSoD8PAohqQl8yPivhtgo7CrLD7s5A-X) <br>
+[????]() <br>
 
 **Outros**
 
