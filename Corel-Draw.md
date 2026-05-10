@@ -22,5 +22,6 @@ Obs. Usar a versão x24
 
 **Outros**
 
+[Técnicas de vetorização avanaçada](https://www.youtube.com/watch?v=MIWXIAAEFCc) <br>
 [FERRAMENTA PREENCHIMENTO INTELIGENTE ( COREL SNAKE )](https://www.youtube.com/watch?v=hlUl6v2wotA) <br>
 [Série Vetorização](https://www.youtube.com/watch?v=2tUxe5mbJyM&list=PLcgaNiMuDV7yeu7wqgql1giDR6GyBTgdi) <br>
