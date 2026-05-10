@@ -1,5 +1,7 @@
 **Designer gráfico para marketing digital**
 
+Associado a [Canvas](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Canvas) <br>
+
 [O Novo Designer - Curso de Design para Lançamentos e Infoprodutos/Infoprodutores](https://www.youtube.com/watch?v=jQsZJtk4uv0&list=PLzOvNsZb9SQUVupPlKAX2qLsGz2EIPlet) <br>
 [AULÃO DE FIGMA - Criando uma Landing Page do zero!](https://www.youtube.com/watch?v=CLfBN8zLXw4) <br>
 [Como fazer Design para lançamento](https://www.youtube.com/watch?v=M9IAO1IDFzw) <br>
