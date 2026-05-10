@@ -11,7 +11,10 @@ Obs. Usar a versão x24
 
 [COMO CRIAR PANFLETO PARA RESTAURANTE // COREL SNAKE](https://www.youtube.com/watch?v=b8od2qrNvSI) <br>
 [CRIANDO UMA LOGO // COREL SNAKE](https://www.youtube.com/watch?v=yOfAIVQcHcQ) <br>
+[LOGO TIPO DO ABSOLUTO ZERO](https://www.youtube.com/playlist?list=PLcgaNiMuDV7xgjQ8AX9fW5X3SY_oDFBlN) <br>
 [COMO FAZER UM CARTAO DE VISITA ( COREL SNAKE )](https://www.youtube.com/watch?v=cIpb239QuEw) <br>
+[Faça em 10 minutos](https://www.youtube.com/watch?v=mWxL4gkMYaY&list=PLcgaNiMuDV7yH0Ao2DVxydCGdrS9qhmZz) <br>
+[Série Logotipos](https://www.youtube.com/watch?v=Tt0MgT7nEBQ&list=PLcgaNiMuDV7xO-iroOZPlJY3kP5nqlYwd) <br>
 
 **Sites de Blogs**
 
@@ -20,3 +23,4 @@ Obs. Usar a versão x24
 **Outros**
 
 [FERRAMENTA PREENCHIMENTO INTELIGENTE ( COREL SNAKE )](https://www.youtube.com/watch?v=hlUl6v2wotA) <br>
+[Série Vetorização](https://www.youtube.com/watch?v=2tUxe5mbJyM&list=PLcgaNiMuDV7yeu7wqgql1giDR6GyBTgdi) <br>
