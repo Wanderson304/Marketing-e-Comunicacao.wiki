@@ -9,8 +9,13 @@ Associado a [designer Gráfico](https://github.com/Wanderson304/Marketing-e-Comu
 
 **Corel Draw**
 
+Obs. Usar a versão x24
+
+[Curso de CorelDraw 2023-para iniciante](https://www.youtube.com/watch?v=radl7lStYoY&list=PLIP6dJnA-ogabHgrfzpHRw0n54oWbWOQp) <br>
+[APRENDA CorelDraw EM 1 HORA! CURSO INTENSIVO PARA INCIANTES](https://www.youtube.com/watch?v=PsVOfG5UK4E) <br>
+[COREL DRAW PARA INICIANTES: CURSO COMPLETO GRATUITO](https://www.youtube.com/watch?v=mRk6thSHZLY) <br>
 [Curso Grátis de Corel Draw Completo do zero ao avançado 2023](https://www.youtube.com/watch?v=8YI51oCgnA8&list=PLlSoD8PAohqQl8yPivhtgo7CrLD7s5A-X) <br>
-[????]() <br>
+
 
 **Outros**
 
