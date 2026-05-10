@@ -10,6 +10,11 @@ Obs. Usar a versão x24
 **Projetos**
 
 [COMO CRIAR PANFLETO PARA RESTAURANTE // COREL SNAKE](https://www.youtube.com/watch?v=b8od2qrNvSI) <br>
+[CRIANDO UMA LOGO // COREL SNAKE](https://www.youtube.com/watch?v=yOfAIVQcHcQ) <br>
+
+**Sites de Blogs**
+
+[Corel Snake](https://www.youtube.com/@CorelSnake) - [[Youtube]]  <br>
 
 **Outros**
 
