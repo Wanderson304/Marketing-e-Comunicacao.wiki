@@ -44,6 +44,7 @@
 
 [Food-Menu menu Digital](https://www.youtube.com/@FoodMenuMenuDigital) - Canal do youtube <br>
 [Eccos TV mídia indoor](https://www.youtube.com/@EccosTVmidiaindoor) - Canal do youtube <br>
+[Exemplo de Painel de Leds Slim](https://www.cerplac.com.br/pd-9831ba-luminoso-menu-slim-personalizado.html?ct=&p=1&s=1) <br>
 
 **Cobrança de midia**
 
