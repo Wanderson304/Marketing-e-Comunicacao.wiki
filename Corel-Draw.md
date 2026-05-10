@@ -1,5 +1,7 @@
 **Corel Draw**
 
+Associado a [Canvas](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Canvas) <br>
+
 Obs. Usar a versão x24
 
 [Curso de CorelDraw 2023-para iniciante](https://www.youtube.com/watch?v=radl7lStYoY&list=PLIP6dJnA-ogabHgrfzpHRw0n54oWbWOQp) - ... <br>
